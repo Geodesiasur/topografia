@@ -1,0 +1,5 @@
+{
+  "name": "GeodesiaSur Terra-Acua",
+  "description": "Plataforma de precisión para geodesia y topografía. Dibuja áreas, puntos y solicita presupuestos directamente.",
+  "requestFramePermissions": ["geolocation"]
+}
